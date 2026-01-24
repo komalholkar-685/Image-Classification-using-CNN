@@ -1,31 +1,49 @@
-# Image Classification using CNN (TensorFlow/Keras)
+# Image Classification using CNN 🧠📷
 
-## Overview
-This project implements a Convolutional Neural Network (CNN) for image classification
-using TensorFlow and Keras. The model is trained on the CIFAR-10 dataset and can classify
-images into 10 categories (animals and objects).
+## 📌 Project Overview
+This project implements an **Image Classification system using Convolutional Neural Networks (CNN)** 
+built with **TensorFlow and Keras**. The model is trained on the **CIFAR-10 dataset** to classify images 
+of objects and animals into 10 categories.
 
-## Features
-- CNN model built with Keras
-- Uses CIFAR-10 dataset
-- Training and evaluation script
-- Easy to extend to custom datasets
-
-## Requirements
-- Python 3.8+
-- TensorFlow
+## 🚀 Technologies Used
+- Python
+- TensorFlow / Keras
 - NumPy
 - Matplotlib
 
-## How to Run
+## 🏗️ Project Architecture
+1. Image Input (32x32 RGB)
+2. Convolution + ReLU
+3. Max Pooling
+4. Fully Connected Layers
+5. Softmax Output
+
+## 📂 Project Structure
+```
+Image_Classification_CNN/
+│── model.py
+│── train.py
+│── requirements.txt
+│── screenshots/
+│   ├── training_accuracy.png
+│   ├── training_loss.png
+```
+
+## ⚙️ How to Run
 ```bash
 pip install -r requirements.txt
 python train.py
 ```
 
-## Dataset
-CIFAR-10 (automatically downloaded by Keras)
+## 📊 Results
+- Achieves good accuracy on CIFAR-10 dataset
+- Model saved as `cnn_model.h5`
+- Training accuracy and loss visualized
 
-## Output
-- Trained model saved as `cnn_model.h5`
-- Training accuracy and loss plots
+## 🔮 Future Enhancements
+- Use custom datasets (medical images, animals, vehicles)
+- Apply data augmentation
+- Deploy using Flask or Streamlit
+
+## 👩‍💻 Author
+Komal Holkar
